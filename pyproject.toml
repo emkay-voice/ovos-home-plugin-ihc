@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-home-plugin-ihc"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "LK IHC as a brand of ovos-PHAL-plugin-home: the lights, outlets and sensors of an IHC installation, with the project's rooms, in the one home, over the controller's own local API, all in the house. Made for Emkay."
 readme = "README.md"
 license = {text = "Apache-2.0"}

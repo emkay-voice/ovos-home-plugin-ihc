@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#003070' width='50' height='50' style='vertical-align:bottom'/> ovos-home-plugin-ihc
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-home-plugin-ihc/main/icon.png' card_color='#003070' width='50' height='50' style='vertical-align:bottom'/> ovos-home-plugin-ihc
 
 [LK IHC](https://www.lk.dk) as one brand of the one home for OpenVoiceOS, [ovos-PHAL-plugin-home](https://github.com/emkay-voice/ovos-PHAL-plugin-home): the lights, outlets and sensors of an IHC installation – found in so many Danish houses – with the project's own rooms.
 
