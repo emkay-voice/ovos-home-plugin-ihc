@@ -33,6 +33,10 @@ Which LK product is what follows Home Assistant's IHC integration (its `ihc_auto
 
 Against a project and notifications as the controller gives them, in the tests – not yet against a controller of our own. Reports from real IHC houses are very welcome in the issues.
 
+## Questions and ideas
+
+Ask, share an idea or show what you made in [Smart home](https://github.com/orgs/emkay-voice/discussions/categories/smart-home) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/ovos-home-plugin-ihc/issues).
+
 ## License
 
 Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen. The product table comes from Home Assistant's IHC integration (Apache-2.0).
